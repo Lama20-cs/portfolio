@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lama Alshareef | Portfolio</title>
+  <meta name="description" content="Portfolio of Lama Alshareef: Computer Science projects, technical skills, and contact details.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lama Alshareef | Computer Science Student">
+  <meta property="og:description" content="Computer Science portfolio showcasing technical projects, skills, and academic background by Lama Alshareef.">
+  <meta property="og:image" content="https://lama20-cs.github.io/portfolio/assets/og-image.png">
+  <meta property="og:url" content="https://lama20-cs.github.io/portfolio/">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Main navigation">
+      <a class="brand" href="#hero">Lama Alshareef</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="pill" type="button">Dark mode 🌙</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="hero" class="hero">
+      <div class="container">
+        <h1>Lama Alshareef</h1>
+        <p class="hero-role">Computer Science student at Umm Al-Qura University with a strong foundation in technology and problem-solving.</p>
+        <p class="muted">I enjoy building practical technical solutions and applying my academic knowledge across different areas of IT.</p>
+        <div class="actions">
+          <a href="#projects" class="btn btn-primary">View my projects</a>
+          <a href="assets/cv.pdf" class="btn" download>Download my CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="grid">
+          <article class="card wide">
+            <h3>Short intro</h3>
+            <p>I focus on writing clean, well-organized code, understanding systems, and building reliable, user-friendly solutions.</p>
+          </article>
+          <article class="card">
+            <h3>University</h3>
+            <p>B.S. in Computer Science.<br>Umm Al-Qura University.<br>GPA: 3.79 / 4.0.<br>Expected graduation: June 2028.</p>
+          </article>
+          <article class="card">
+            <h3>Currently learning</h3>
+            <p>JavaScript and interactive web development.</p>
+          </article>
+          <article class="card">
+            <h3>Interests</h3>
+            <p>Exploring various IT fields, interface design, and interior design.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <h3 class="subtitle">Languages</h3>
+        <ul class="tags">
+          <li class="pill">HTML</li>
+          <li class="pill">CSS</li>
+          <li class="pill">JavaScript</li>
+          <li class="pill">Java</li>
+          <li class="pill">Python</li>
+          <li class="pill">C++</li>
+          <li class="pill">Assembly (MIPS)</li>
+          <li class="pill">SQL</li>
+        </ul>
+
+        <h3 class="subtitle">Tools</h3>
+        <ul class="tags">
+          <li class="pill">GitHub</li>
+          <li class="pill">Figma</li>
+          <li class="pill">MySQL</li>
+        </ul>
+
+        <h3 class="subtitle">Core Areas</h3>
+        <ul class="tags">
+          <li class="pill">UI Design</li>
+          <li class="pill">Web Development</li>
+          <li class="pill">Database Design</li>
+          <li class="pill">Software Development</li>
+          <li class="pill">System Analysis (UML)</li>
+          <li class="pill">Software Documentation (Waterfall)</li>
+        </ul>
+
+        <h3 class="subtitle">Soft Skills</h3>
+        <ul class="tags">
+          <li class="pill">Leadership</li>
+          <li class="pill">Time Management</li>
+          <li class="pill">Problem-Solving</li>
+          <li class="pill">Attention to Detail</li>
+          <li class="pill">Teamwork & Collaboration</li>
+          <li class="pill">Adaptability & Fast Learning</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="tags filter-bar">
+          <button class="pill filter-btn" data-category="all" aria-pressed="true" type="button">All</button>
+          <button class="pill filter-btn" data-category="web" aria-pressed="false" type="button">Web</button>
+          <button class="pill filter-btn" data-category="design" aria-pressed="false" type="button">Design</button>
+          <button class="pill filter-btn" data-category="desktop" aria-pressed="false" type="button">Desktop</button>
+          <button class="pill filter-btn" data-category="database" aria-pressed="false" type="button">Database</button>
+          <button class="pill filter-btn" data-category="graphics" aria-pressed="false" type="button">Graphics</button>
+          <button class="pill filter-btn" data-category="Documentation" aria-pressed="false" type="button">Documentation</button>
+        </div>
+
+        <div id="projects-grid" class="grid"></div>
+
+        <template id="project-card-template">
+          <article class="card project-card">
+            <img src="" alt="" width="800" height="450" loading="lazy">
+            <div class="project-body">
+              <h3></h3>
+              <p></p>
+              <a class="project-link" href="#" target="_blank" rel="noopener">View in GitHub</a>
+            </div>
+          </article>
+        </template>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <article class="card center">
+          <p>I am currently seeking an IT internship where I can contribute, learn, and gain hands-on experience across any technical domain. Feel free to reach out for internships or collaboration.</p>
+          <div class="actions center-actions">
+            <a href="mailto:lama_34@icloud.com" class="btn btn-primary">Email</a>
+            <a href="https://www.linkedin.com/in/lama-alshareef-067a69364" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Lama20-cs" class="btn" target="_blank" rel="noopener">GitHub</a>
+            <button id="copy-email-btn" class="btn" type="button" data-email="lama_34@icloud.com">Copy Email 📋</button>
+          </div>
+          <p id="copy-message" class="copy-message" role="status" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Lama Alshareef — built in the Zero to Portfolio bootcamp</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
